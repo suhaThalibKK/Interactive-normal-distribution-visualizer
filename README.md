@@ -2,6 +2,10 @@
 
 An interactive browser-based tool for exploring normal distributions through adjustable parameters, probability calculations, seeded simulations, CSV data analysis, and downloadable results.
 
+## Visual interactions
+
+[Open the interactive visualizer](https://suhathalibkk.github.io/Interactive-normal-distribution-visualizer/)
+
 Open `index.html` in a desktop or mobile browser. All calculations and file processing run locally in the browser.
 
 ## Features
